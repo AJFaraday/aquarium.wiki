@@ -10,7 +10,21 @@ The object of this challenge is to write a JavaScript class to instruct the beha
 
 # How the game works
 
+* The game takes place in some 2 dimensional water. In Standard Mode™️, this is 1024 pixels wide and 768 pixels high.
+* Time moves in ‘ticks’, 100 ticks per second.
+* The game ends when there are no more snakes left, or 5 minutes (30,000 ticks) have elapsed.
+* You can press S on the keyboard to scroll through pages of live statistics about the game.
+
+## Anatomy of a snake
+
+* A snake consists of one head, and one or more (or fewer) tail segments.
+* The first tail segment follows the head.
+* Subsequent tail segments follow each other, in sequence.
+* Each snake starts each game with 2 tail segments.
+
 ## The movement dynamic
+
+Never-spotteds are always on the move, they can’t stop, they just keep going. 
 
 * Snakes start with a speed of 20 Speed Units (Su).
 * They turn towards a target at a constant turning speed.
@@ -19,7 +33,37 @@ The object of this challenge is to write a JavaScript class to instruct the beha
 
 ## The eating dynamic
 
+Water snakes survive by eating small blue squares known as food.
+
+* Foods are introduced to the environment at intervals determined by the game mode.
+* If a snake eats food (it’s head comes into contact with it):
+** The snake scores one point. 
+** It will speed up by 0.1 Su.
+** It will gain 1 Hp.
+** It will grow by 1 tail segment.
+** It’s starvation timer will reset.
+
+## The Starvation Dynamic
+
+Translucent water snakes can’t live very long without eating. The time has come to consider what happens when they can not eat.
+
+* Snakes have a starvation interval of 500 ticks.
+* Their starvation timer will reset if they eat food or bite another snake’s tail.
+* If 500 ticks elapse without the timer resetting, the snake will shrink by 1 tail segment.
+* If 500 ticks elapse without the timer resetting, and it has no tail segments, it will die of starvation. 
+
 ## The biting dynamic
+
+Snakes are highly competitive, and will bite any tail they come into contact with. But snake isn’t their natural diet and they’ll only eat enough to stave off starvation.
+
+* The head, and first two tail segments, can not be bitten.
+* If a snake bites another snake’s tail:
+** The biter scores one point.
+** The biter speeds up by 10% of the bitten snake’s Sp.
+
+## Scoring
+
+## “Randomness”
 
 # How to write an entry
 
