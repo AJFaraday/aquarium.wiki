@@ -78,7 +78,23 @@ When a snake dies, it leaves a pale imprint on it’s final position.
 
 ## Scoring
 
+A snake can gain points by:
+
+* Eating a food
+* Biting another snake
+* Plus a bonus point for every 500(?) ticks it survives for.
+
+In game modes where there is more than one snake of the same behaviour, an average of their scores will count towards the overall total.
+
 ## “Randomness”
+
+The game uses seedrandom to produce consistent results from Math.random(). This means that snake positions, food placement, random snake decisions and ultimately results will be identical each time a game is started with a specific configuration.
+
+I’ve done this so the tournament can be run quickly with consistent results. It will also allow you to re-run tournament matches and see exactly what happened.
+
+## Game modes
+
+## The tournament
 
 # How to write an entry
 
