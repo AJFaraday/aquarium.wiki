@@ -1,3 +1,9 @@
+Key links:
+
+* menu
+* git repo
+* chat
+
 Meet the never-spotted translucent water snake.
 
 (Gif here?)
@@ -92,9 +98,20 @@ The game uses seedrandom to produce consistent results from Math.random(). This 
 
 I’ve done this so the tournament can be run quickly with consistent results. It will also allow you to re-run tournament matches and see exactly what happened.
 
+# The Menu
+
+The game menu can be found at https://ajfaraday.github.io/aquarium/menu.html, or accessed by pressing m at any point during a game.
+
+## Config form
+
+* Snake - Select a behaviour to be highlighted throughout the menu. Links to all other matches will be disabled.
+* Standard - If this is selected, matches will take place on a 1024 x 768 field. The same size used for the tournament.
+* Stats - Select which page of stats you’d like to see. You can change this during a match by pressing s to scroll through the stats pages.
+
 ## Game modes
 
-## The tournament
+
+# The tournament
 
 # How to write an entry
 
