@@ -108,6 +108,14 @@ The game menu can be found at https://ajfaraday.github.io/aquarium/menu.html, or
 * Standard - If this is selected, matches will take place on a 1024 x 768 field. The same size used for the tournament.
 * Stats - Select which page of stats you’d like to see. You can change this during a match by pressing s to scroll through the stats pages.
 
+The matches are represented on the menu by ‘flags’, which inherit their colours from the behaviours involved in the match. 
+
+There are three main types of flag for three main types of match:
+
+* All colours: These are free-for-all game configs where there’s at least one snake of every behaviour. There’s one big flag for each config.
+* One colour: A single behaviour is involved in this game. Single colour flag grids have game configs  as rows.
+* Two colours: A Vs. style game with two behaviours involved. There is a grid for each Vs. style game config, showing every combination of behaviours both ways around.
+
 ## Game modes
 
 
