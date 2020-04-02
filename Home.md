@@ -98,6 +98,8 @@ The game uses seedrandom to produce consistent results from Math.random(). This 
 
 I’ve done this so the tournament can be run quickly with consistent results. It will also allow you to re-run tournament matches and see exactly what happened.
 
+Note: The seed used for randomisation can _and will_ change without warning. When I eventually close the challenge, the final scores will be decided on a never-before used seed.
+
 # The Menu
 
 The game menu can be found at https://ajfaraday.github.io/aquarium/menu.html, or accessed by pressing m at any point during a game.
