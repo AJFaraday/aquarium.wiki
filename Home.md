@@ -43,11 +43,11 @@ Water snakes survive by eating small blue squares known as food.
 
 * Foods are introduced to the environment at intervals determined by the game mode.
 * If a snake eats food (it’s head comes into contact with it):
-** The snake scores one point. 
- * It will speed up by 0.1 Su.
- * It will gain 1 Hp.
- * It will grow by 1 tail segment.
- * It’s starvation timer will reset.
+* * The snake scores one point. 
+* * It will speed up by 0.1 Su.
+* * It will gain 1 Hp.
+* * It will grow by 1 tail segment.
+* * It’s starvation timer will reset.
 
 ## The Starvation Dynamic
 
