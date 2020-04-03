@@ -64,16 +64,16 @@ Snakes are highly competitive, and will bite any tail they come into contact wit
 
 * The head, and first two tail segments, can not be bitten.
 * If a snake bites another snake’s tail:
-** The biter scores one point.
-** The biter speeds up by 10% of the bitten snake’s Sp.
-** The biter’s starvation timer is reset.
-** The bitten tail segment, and all subsequent tail segments are removed.
-** For each removed tail segment, the bitten snake loses 2 Hp.
-** The bitten snake’s speed resets to 20 Su.
+  * The biter scores one point.
+  * The biter speeds up by 10% of the bitten snake’s Sp.
+  * The biter’s starvation timer is reset.
+  * The bitten tail segment, and all subsequent tail segments are removed.
+  * For each removed tail segment, the bitten snake loses 2 Hp.
+  * The bitten snake’s speed resets to 20 Su.
 * If a snake bites it’s own tail:
-** It’s speed is reset to 20 Su.
-** The bitten tail segment, and all subsequent tail segments will be removed.
-** For each removes tail segment, the snake loses 2 Hp.
+  * It’s speed is reset to 20 Su.
+  * The bitten tail segment, and all subsequent tail segments will be removed.
+  * For each removes tail segment, the snake loses 2 Hp.
 * If a snake is reduced to 0 or fewer Hp, it will die.
 
 ## The fossil bed
