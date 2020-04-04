@@ -120,6 +120,17 @@ There are three main types of flag for three main types of match:
 
 ## Game modes
 
+A successful snake behaviour will thrive in a wide variety of environments, and with any rival the challenge throws at them.
+
+To test every aspect of a snake’s abilities, the tournament involves a number of different game configurations.
+
+* Battle Royale - All Snakes: One snake of each behaviour starts together and competes for the same food.
+* Big Swarm Mode - All Snake’s: In this mode there will be 10 snakes of each behaviour. It’s a real crush BUT _this is a high food environment_! A new food is introduced every 5 ticks, 20 foods per second. This means big rewards for snakes which survive the initial crush.
+* Famine Mode - All Snakes: Just like Battle Royale except famine mode is engaged. To test your snake’s ability when food is scarce, every time a food is consumed, the interval in which new food is introduced increases by 5 ticks.
+* Solo on Grid - Only one snake participates. The game begins with a grid, where the whole field is filled with food in 100 pixel intervals. No new food will be introduced. To beat the grid, take the food, avoid biting your tail and survive.
+* Swarm Mode - Only one behaviour participates, but there are twenty different snakes of the same behaviour. The average of their scores counts towards the tournament. How will your snake coexist with 19 identically coded companions?
+* Famine Mode: Your snake takes on its own famine mode challenge. Each food it eats will increase the interval new food is introduced in by 50 ticks.
+* Duel: Two snake’s of (usually) different behaviours participate. 
 
 # The tournament
 
