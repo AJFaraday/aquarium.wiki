@@ -110,6 +110,16 @@ The game menu can be found at https://ajfaraday.github.io/aquarium/menu.html, or
 * Standard - If this is selected, matches will take place on a 1024 x 768 field. The same size used for the tournament.
 * Stats - Select which page of stats you’d like to see. You can change this during a match by pressing s to scroll through the stats pages.
 
+## Leaderboard
+
+The leaderboard, beside the Config form shows the current official scores. The top three and the currently highlighted behaviour are always visible, and you can click ‘Show All’ for a complete table.
+
+Hovering over a behaviour name will show you a list of the matches it has won (highest average score).
+
+Clicking on a behaviour name will take you to a complete list of its matches. In this list you can hover to see the scores of all behaviours in a match, or click to see the match replayed.
+
+# Matches
+
 The matches are represented on the menu by ‘flags’, which inherit their colours from the behaviours involved in the match. 
 
 There are three main types of flag for three main types of match:
@@ -130,11 +140,13 @@ To test every aspect of a snake’s abilities, the tournament involves a number 
 * Solo on Grid - Only one snake participates. The game begins with a grid, where the whole field is filled with food in 100 pixel intervals. No new food will be introduced. To beat the grid, take the food, avoid biting your tail and survive.
 * Swarm Mode - Only one behaviour participates, but there are twenty different snakes of the same behaviour. The average of their scores counts towards the tournament. How will your snake coexist with 19 identically coded companions?
 * Famine Mode: Your snake takes on its own famine mode challenge. Each food it eats will increase the interval new food is introduced in by 50 ticks.
-* Duel: Two snake’s of (usually) different behaviours participate. 
+* Duel: Two snake’s of (usually) different behaviours compete directly for the same food. (If they’re both the same behaviour, the result is averaged).
+* One Vs. Five: A single snake takes on a gang of five which all have the same behaviour. The odds of surviving are in favour of the gang, but the single snake doesn’t have to share it’s points.
+* (Vs.) Famine Mode: Two snake’s compete with famine mode engaged. Each food eaten will increase the food spawn interval by 10 ticks.
 
 # The tournament
 
-# How to write an entry
+The tournament is run as a command line script which runs every match available in the menu and records all the scores. This will run automatically and be added to the repository when entries are added or modified.
 
-# How the competition works
+# How to write an entry
 
