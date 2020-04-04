@@ -141,7 +141,7 @@ To test every aspect of a snake’s abilities, the tournament involves a number 
 * Swarm Mode - Only one behaviour participates, but there are twenty different snakes of the same behaviour. The average of their scores counts towards the tournament. How will your snake coexist with 19 identically coded companions?
 * Famine Mode: Your snake takes on its own famine mode challenge. Each food it eats will increase the interval new food is introduced in by 50 ticks.
 * Duel: Two snake’s of (usually) different behaviours compete directly for the same food. (If they’re both the same behaviour, the result is averaged).
-* One Vs. Five: A single snake takes on a gang of five which all have the same behaviour. The odds of surviving are in favour of the gang, but the single snake doesn’t have to share it’s points.
+* One Vs. Five: A single snake (top-left of the flag) takes on a gang of five which all have the same behaviour (bottom-right of the flag). The odds of surviving are in favour of the gang, but the single snake doesn’t have to share it’s points.
 * (Vs.) Famine Mode: Two snake’s compete with famine mode engaged. Each food eaten will increase the food spawn interval by 10 ticks.
 
 # The tournament
