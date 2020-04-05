@@ -143,10 +143,13 @@ To test every aspect of a snake’s abilities, the tournament involves a number 
 * Duel: Two snake’s of (usually) different behaviours compete directly for the same food. (If they’re both the same behaviour, the result is averaged).
 * One Vs. Five: A single snake (top-left of the flag) takes on a gang of five which all have the same behaviour (bottom-right of the flag). The odds of surviving are in favour of the gang, but the single snake doesn’t have to share it’s points.
 * (Vs.) Famine Mode: Two snake’s compete with famine mode engaged. Each food eaten will increase the food spawn interval by 10 ticks.
+* (Vs.) Grid Mode: Same as grid mode, no new food will be spawned but two snakes will take their place on the grid.
 
 # The tournament
 
 The tournament is run as a command line script which runs every match available in the menu and records all the scores. This will run automatically and be added to the repository when entries are added or modified.
 
 # How to write an entry
+
+# The API
 
