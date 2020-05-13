@@ -1,8 +1,8 @@
 Key links:
 
-* menu
-* git repo
-* chat
+* Menu: https://ajfaraday.github.io/aquarium/menu.html
+* Git repo: https://github.com/AJFaraday/aquarium
+* Chat: 
 
 Meet the never-spotted translucent water snake.
 
@@ -149,7 +149,29 @@ To test every aspect of a snake’s abilities, the tournament involves a number 
 
 The tournament is run as a command line script which runs every match available in the menu and records all the scores. This will run automatically and be added to the repository when entries are added or modified.
 
+The results of the tournament will be viewable:
+
+* At the top of [the menu](https://ajfaraday.github.io/aquarium/menu.html)
+* On the [matches page](https://ajfaraday.github.io/aquarium/matches.html)
+* On the snippet at the bottom of this post.
+
+You can also see more detailed results of any match by hovering your mouse over a flag in the menu.
+
 # How to write an entry
 
+First, set up a local instance of the Aquarium software:
+
+* Install npm
+* `git clone git@github.com:AJFaraday/aquarium.git`
+* `cd aquarium`
+* `npm install`
+* `./run_matches.sh` # It should take a little while to run the tournament.
+* Test the game by opening index.html in a browser.
+* Get to the main menu by opening menu.html in a browser.
+
+
+
 # The API
+
+
 
