@@ -174,14 +174,13 @@ Next, create your snake behaviour (using name 'mysnake' as an example)
 
 * `cp template_behaviour.js default_behaviours/mysnake.js`
 * Change 'Template' to the camel-case name of your behaviour, twice on line 5.
-* Change the `name()` and `colour` functions to something you can recognise.
+* Change the `name()` and `colour()` functions to something you can recognise.
 
-To see it in action:
-
-* 
+To see it in action ():
 
 
 
+Check it's ready for 
 
 # The API
 
